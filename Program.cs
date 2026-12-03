@@ -1,4 +1,4 @@
-Console.WriteLine("Welcome to ADET, students!");
+Console.WriteLine("Welcome, students!"); 
 Console.WriteLine("Thank you for visiting!");
 
 var builder = WebApplication.CreateBuilder(args);
